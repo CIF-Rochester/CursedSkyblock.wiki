@@ -1,4 +1,4 @@
-# No Wandering Traders
+# Don't get Scammed
 Typically you can obtain more saplings in skyblock by buyng them from wandering traders. This is a slow and RNG dependent process. So, why not use a slow but not RNG dependent process?
 
 # Bonemealing Grass Blocks
