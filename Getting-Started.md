@@ -26,4 +26,4 @@ A similar process can be used to obtain lava, though it is a little more complic
 
 # End of Tutorial
 
-At this point you probably understand the basics of this: weird anvil recipes. Don't worry, there's more to come. In the mid game!
+At this point you probably understand the basics of the game. It's just skyblock but with new mechanics designed to introduce a little challenge and make getting usually unobtainable resources possible. Your next steps should be to familiarize yourself with all the custom mechanics that have been introduced and figure out how to progress on your own. However, if you are feeling lost we have a few tutorials on how to do certain things.
