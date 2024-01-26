@@ -13,7 +13,7 @@ First place a dropper or dispenser down. Beneath the air block in front of the d
 ## Example: Gravel factory
 ### The Recipe
 If you are not aware, you can create gravel by this process: Cobblestone -> Gravel
-This is how we will make gravle.
+This is how we will make gravel.
 
 ### The generator
 Obviously a cobblestone generator can be used to produce our cobblestone. Build a basic cobblestone generator and place a Packed Ice block beneath the block where cobblestone will form to force the generator to produce only cobblestone. Set up a piston to push the cobblestone out of the generator, You will need a 5 Repeater timer to ensure that the piston only pushes when cobblestone is present.
