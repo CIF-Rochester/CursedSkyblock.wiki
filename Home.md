@@ -7,6 +7,8 @@ Enable void generation in both the overworld and nether. End not recommended. [h
 # Tutorials
 Feeling lost? See these tutorials to find your way!
 * [Getting Started](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Getting-Started)
+* [Dirt Duping](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Duping-your-Dirt-for-Dirt-Cheap)
+* [Getting Grass](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Touching-Grass)
 # Custom Mechanics
 Cursed skyblock has many custom mechanics to make obtaining specific items more possible. See these pages for details.
 
