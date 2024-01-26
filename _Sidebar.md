@@ -1,5 +1,10 @@
 # Mechanics
-[Anvil Crushing](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Anvil-Crushing)
+* [Anvil Crushing](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Anvil-Crushing)
+* [Anvil Crushing automation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Anvil-Factories)
+* [Saplings from Grass](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Getting-Other-Saplings)
+* [Moss Transmutation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Moss-Mechanics)
+* [Mossy Cobblestone Generation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Mossy-Cobblestone-Generation)
+* [Sneak Sim](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Plant-Growth-Acceleration)
 
 # Tutorials
 * [Getting Started](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Getting-Started)
