@@ -1,13 +1,13 @@
 # Cursed Skyblock
 ### A weird Skyblock gamemode with the objective of making nearly every block and item obtainable without wandering traders (and other RNG dependent mechanisms)
 
-# Recommended Settings:
+# Recommended Settings
 Enable void generation in both the overworld and nether. End not recommended. [how to here](https://github.com/CIF-Rochester/CursedSkyblock)
 
 # Tutorials
 Feeling lost? See these tutorials to find your way!
 * [Getting Started](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Getting-Started)
-# Custom Mechanics:
+# Custom Mechanics
 Cursed skyblock has many custom mechanics to make obtaining specific items more possible. See these pages for details.
 
 * [Anvil Crushing](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Anvil-Crushing)
