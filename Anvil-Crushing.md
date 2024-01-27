@@ -1,3 +1,6 @@
+# Pressing Things Down
+Dropping an anvil on certain blocks and structures may have custom interactions. This is a list of all of them.
+
 # Juicer Interactions
 The "Juicer" structure is a Cauldron with an Iron Bar on top of it. All juicer recipes require anvilling a block placed on top of the iron bar. All drops will land in the cauldron.
 * Cobblestone -> (1%) Fills cauldron with lava
@@ -9,6 +12,11 @@ The "Juicer" structure is a Cauldron with an Iron Bar on top of it. All juicer r
 * Snow Layer -> Raises the cauldron powdered snow level by 1.
 * Magma Block -> Fills the cauldron with lava.
 * Moss Block -> (3%) Glowberries (3%) Azalea (3%) Flowering Azalea (3%) Small Dripleaf (2%) Big Dripleaf (2%) Spore Blossom
+
+# Lava Bathing
+The lava bath is a cauldron filled with lava. Placing specific blocks on top and anvilling them will use up the lava and create a new item.
+* Stone -> Netherrack
+* Water -> Obsidian
 
 # Compressing Interactions
 Some blocks have compression interactions with anvils. Compressions only occur between two or more blocks. The bottom block is the block listed last.
