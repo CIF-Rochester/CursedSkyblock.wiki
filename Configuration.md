@@ -1,5 +1,8 @@
 # Config Files
-All config files are saved in plugins/config/cursedskyblock. They are saved in VSON format. Modifying them is not hard if you understand the 'name = value' syntax. 
+Cursed Skyblock is designed to be configurable (or rather is WIP on configurability). All config files are saved in plugins/config/cursedskyblock. They are saved in VSON format in .txt files. Modifying them is not hard if you understand the 'name = value' syntax. Running /reload cursedskyblock will reload these files.
+
+# Toggling Mechanics
+Some mechanics can be toggled at this time. The settings are found in mechanics.txt
 
 # Currently Supported Configuration
 * [Block Generators](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Configuration-Block-Generators)
