@@ -17,3 +17,4 @@
 # For Devs and Server Owners
 * [IDE Setup](https://github.com/CIF-Rochester/CursedSkyblock/wiki/IDE-Setup)
 * [Server Setup](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Server-Setup)
+* [Configuration](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Configuration)
