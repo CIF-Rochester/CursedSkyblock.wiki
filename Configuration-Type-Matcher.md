@@ -1,3 +1,5 @@
+# Type
+`Enum`
 # Matcher
 The Matcher type is an Enum with only 3 options: ANY, ONLY, and EXCEPT. It is specifically to compare a value to a List of values and return that the value is a part of the list.
 
