@@ -1,4 +1,5 @@
 # Mechanics
+* [Ore Generators](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Ore-Generators)
 * [Anvil Crushing](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Anvil-Crushing)
 * [Anvil Crushing automation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Anvil-Factories)
 * [Saplings from Grass](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Getting-Other-Saplings)
