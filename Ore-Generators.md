@@ -47,3 +47,5 @@ Basalt generators exist in vanilla! To make one, place a Soul Soil Block and the
 * Nether Quartz Ore: 10
 * Nether Gold Ore: 7
 * Ancient Debris: 1
+
+Disabled by Packed Ice Placed EAST of the formed block. Yes, as in the direction. Unfortunately due to the limitations of bukkit (and some considerations about server performance) I had to do it this way. Figure out which way is East.
