@@ -33,8 +33,8 @@ Some blocks have compression interactions with anvils. Compressions only occur b
 * Sponge = Slime Block + Yellow Wool
 * Packed Ice = Ice + Ice
 * Blue Ice = Packed Ice + Packed Ice
-* Suspicious Sand = Terracotta + Sand
-* Suspicious Gravel = Terracotta + Gravel
+* Suspicious Sand = Terracotta + Sand (Not yet able to be brushed for items :()
+* Suspicious Gravel = Terracotta + Gravel (Not yet able to be brushed for items :()
 * Grass = Moss Carpet + Dirt
 * Moss Block = Moss Carpet + Moss Carpet + Moss Carpet
 * Reinforced Deepslate = ? + ? + ? + ? + ? + ? + ? + ? + ?
