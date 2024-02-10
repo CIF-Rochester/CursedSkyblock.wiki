@@ -3,8 +3,10 @@ Dropping an anvil on certain blocks and structures may have custom interactions.
 
 # Juicer Interactions
 The "Juicer" structure is a Cauldron with an Iron Bar on top of it. All juicer recipes require anvilling a block placed on top of the iron bar. All drops will land in the cauldron.
+* Netherack -> (2%) Fills cauldron with lava
+* Cobbled Deepslate -> (1.5%) Fills cauldron with lava
 * Cobblestone -> (1%) Fills cauldron with lava
-* Sand -> (5%) Drops cactus (5%) Drops sugar cane
+* Sand -> (5%) Drops cactus (5%) Drops sugar cane (5%) Drops Sea Grass (5%) Drops Kelp (5%) Drops Sea Pickle
 * Dirt -> (3%) Drops wheat seeds (1%) Drops a fern (1%) Drops short grass (1%) Drops a dead bush (2%) drops Beetroot seeds (1%) Drops sweet berries
 * Mossy Cobblestone -> (85%) Drops a moss carpet
 * Leaves -> (20%) Raises cauldron water level by 1 (4%) drops respective sapling (2% Oak and Dark Oak leaves only) Apple (2% Jungle Leaves) Cocoa Beans
@@ -12,6 +14,10 @@ The "Juicer" structure is a Cauldron with an Iron Bar on top of it. All juicer r
 * Snow Layer -> Raises the cauldron powdered snow level by 1.
 * Magma Block -> Fills the cauldron with lava.
 * Moss Block -> (3%) Glowberries (3%) Azalea (3%) Flowering Azalea (3%) Small Dripleaf (2%) Big Dripleaf (2%) Spore Blossom
+
+# Water Bathing
+The water bath is a cauldron filled with water . Placing specific blocks on top and anvilling them will use up the water  and create a new item.
+* Snow -> Ice
 
 # Lava Bathing
 The lava bath is a cauldron filled with lava. Placing specific blocks on top and anvilling them will use up the lava and create a new item.
