@@ -6,6 +6,7 @@
 * [Moss Transmutation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Moss-Mechanics)
 * [Mossy Cobblestone Generation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Mossy-Cobblestone-Generation)
 * [Lightning Transmutation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Lightning-Transmutation)
+* [Blast Crafting](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Blast-Crafting)
 * [Sneak Sim](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Plant-Growth-Acceleration)
 
 # Tutorials
