@@ -5,6 +5,7 @@
 * [Saplings from Grass](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Getting-Other-Saplings)
 * [Moss Transmutation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Moss-Mechanics)
 * [Mossy Cobblestone Generation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Mossy-Cobblestone-Generation)
+* [Lightning Transmutation](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Lightning-Transmutation)
 * [Sneak Sim](https://github.com/CIF-Rochester/CursedSkyblock/wiki/Plant-Growth-Acceleration)
 
 # Tutorials
