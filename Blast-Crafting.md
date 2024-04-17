@@ -1,5 +1,5 @@
 # Blast Crafting
-Explosions are cool right? Well now they're even cooler! Blowing certain things up can create new items. But be warned! This process is lossy! Trying to blast craft more than one item will not work. Do one recipe at a time! To blast craft, expose the required items to an explosion.
+Explosions are cool right? Well now they're even cooler! Blowing certain things up can create new items. But be warned! This process is lossy! Trying to blast craft more than one recipe will not work. Do one recipe at a time! You can craft multiple of the same recipe at once with one explosion To blast craft, expose the required items to an explosion.
 
 # Recipes
 * Netherite Upgrade Template = Diamond Block, 4x Ancient Debris, 16x Netherrack
