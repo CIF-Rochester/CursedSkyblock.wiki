@@ -11,7 +11,7 @@ Explosions are cool right? Well now they're even cooler! Blowing certain things 
 * Ward Armor Trim = Diamond Block, 4x Deepslate, 16x Cobblestone
 * Silence Armor Trim = Diamond Block, 4x Sculk Shrieker, 16x Cobblestone
 * Snout Armor Trim = Diamond Block, 4x Blackstone, 16x Netherrack
-* Rib Armor Trim = Diamond Block, 4x Bone, 16x Cobblestone
+* Rib Armor Trim = Diamond Block, 4x Bone, 16x Netherrack
 * Eye Armor Trim = Diamond Block, 4x Eye of Ender, 16x Cobblestone
 * Spire Armor Trim = Diamond Block, 4x Chorus Fruit, 16x Cobblestone
 * Pointed Dripstone = Dripstone Block, Arrow
